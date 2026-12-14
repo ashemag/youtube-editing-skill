@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Video"
+  short_description: "Edit long-form YouTube videos in DaVinci Resolve"
+  default_prompt: "Use $youtube-video to cut my talking-head footage in DaVinci Resolve and show me the grade before adding titles and sketches."

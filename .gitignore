@@ -1,0 +1,19 @@
+# Local project media and Resolve exports
+*.mov
+*.mp4
+*.mxf
+*.wav
+*.drp
+*.drt
+*.dra/
+*.srt
+*.vtt
+*.fcpxml
+
+# Local tools and settings
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
